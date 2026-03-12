@@ -1,9 +1,8 @@
-const nome = document.getElementById("nome")
-const btn = document.getElementById("btnEnviar")
-const mensagem = document.getElementById("mensagem")
+const texto = document.getElementById("texto")
+const btn = document.getElementById("btnMudar")
 
 btn.addEventListener("click", function(){
 
-mensagem.textContent = "Olá " + nome.value + "!"
+texto.textContent = "Texto alterado com JavaScript!"
 
 })
