@@ -1,15 +1,14 @@
-const input = document.getElementById("inputTarefa")
-const btn = document.getElementById("btnAdicionar")
-const lista = document.getElementById("listaTarefas")
+const inputTarefa = document.getElementById("inputTarefa")
+const btnAdicionar = document.getElementById("btnAdicionar")
+const listaTarefas = document.getElementById("listaTarefas")
 const mensagem = document.getElementById("mensagem")
 
-btn.addEventListener("click", function(){
+btnAdicionar.addEventListener("click", function(){
 
-const texto = input.value.trim()
+const texto = inputTarefa.value.trim()
 
 if(texto === ""){
-mensagem.innerHTML =
-"<div class='alert alert-danger'>Tarefa vazia!</div>"
+mensagem.innerHTML = "<div class='alert alert-danger'>Tarefa vazia!</div>"
 return
 }
 
@@ -17,11 +16,10 @@ const li = document.createElement("li")
 li.textContent = texto
 li.className = "list-group-item"
 
-lista.appendChild(li)
+listaTarefas.appendChild(li)
 
-input.value = ""
+inputTarefa.value = ""
 
-mensagem.innerHTML =
-"<div class='alert alert-success'>Tarefa adicionada!</div>"
+mensagem.innerHTML = "<div class='alert alert-success'>Tarefa adicionada!</div>"
 
 })
