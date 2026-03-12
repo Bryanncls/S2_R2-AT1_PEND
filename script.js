@@ -1,8 +1,16 @@
-const texto = document.getElementById("texto")
-const btn = document.getElementById("btnMudar")
+const input = document.getElementById("item")
+const btn = document.getElementById("btnAdicionar")
+const lista = document.getElementById("lista")
 
 btn.addEventListener("click", function(){
 
-texto.textContent = "Texto alterado com JavaScript!"
+const li = document.createElement("li")
+
+li.textContent = input.value
+li.className = "list-group-item"
+
+lista.appendChild(li)
+
+input.value = ""
 
 })
